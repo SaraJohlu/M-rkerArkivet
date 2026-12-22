@@ -12,7 +12,7 @@ interface Items {
 
 function App() {
 const [query, setQuery] = useState<string>('')
-const [mediaType, setMediatype] = useState<'movies'|'books'|'series'|'poddcasts'>('movies')
+const [mediaType, setMediatype] = useState<'movies'|'books'|'series'|'documentry'>('movies')
 const [result, setResult] = useState<Items[]>([])
 const [loading, setLoading] = useState<boolean>(false)
 

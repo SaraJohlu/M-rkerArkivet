@@ -1,4 +1,4 @@
-# Developer Logg 
+# Developer Logg
 
 Film och bok tracker med möjlighet till att skriva en kommentar kring filmer samt böcker som man har läst/sett. Och sedan också ranka dem med 1-5. Man ska också kunna leta efter film eller bok genom api och kunna lägga till de i en vill läsa/se lista.
 
@@ -17,7 +17,7 @@ Därefter aktiverar jag miljön genom att skriva: \
 `source venv/Scripts/activate`
 
 När då den aktiveras så kommer (venv) att synas längst ner i vänster hela tiden.
-Därefter installerar jag fastAPI genom att skriva: 
+Därefter installerar jag fastAPI genom att skriva:
 `pip install "fastapi[standard]"`
 
 ### 2026-12-18: Fortsätter med att få Backend att fungera
